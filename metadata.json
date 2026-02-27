@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Regenerator & Comparer",
+  "description": "Upload an image to generate a detailed description. Use that description to create a new, similar AI-generated image, and then get an AI-powered comparison of the original and the new image.",
+  "requestFramePermissions": []
+}
